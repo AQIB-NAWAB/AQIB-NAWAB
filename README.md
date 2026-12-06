@@ -1,47 +1,48 @@
-# Muhammad Aqib
+# Hi, I'm Muhammad Aqib
 
-Software engineer in Lahore working on real-time voice AI, telephony audio pipelines, and backend systems.
+<a href="https://youtu.be/sviflxmcdhM?si=A1rstadfVIMFBgJG">
+  <img src="./assets/voice-ai-talk.png" alt="From Phone Call to AI Conversation: How Voice AI Works Behind the Scenes" width="220" align="right" />
+</a>
 
-Open to Voice AI and software engineering roles (remote).  
-[aqibnawab.top](https://www.aqibnawab.top) · [Resume](https://www.aqibnawab.top/resume) · [Writing](https://www.aqibnawab.top/blogs) · [X](https://x.com/1Muhammad_AQIB) · [LinkedIn](https://www.linkedin.com/in/m-aqib-nawab/) · [Email](mailto:aqibnawab1100@gmail.com)
+I'm a software engineer focused on **Voice AI**: conversational voice agents, real-time speech pipelines (STT -> LLM -> TTS), turn-taking, interruption (barge-in) handling, and voice agent evaluations.
 
-## Voice AI work
+Right now I'm building [QuickStart AI](https://github.com/AQIB-NAWAB/Quickstart-AI) (an open-source platform for AI voice and chat agents), [voice-eval-toolkit](https://github.com/AQIB-NAWAB/voice-eval-toolkit) (barge-in and load evals for LiveKit voice agents), and [telephony-wer-bench](https://github.com/AQIB-NAWAB/telephony-wer-bench) (streaming speech-to-text accuracy and latency benchmarks on call audio).
 
-### [voice-eval-toolkit](https://github.com/AQIB-NAWAB/voice-eval-toolkit) (`qsv`)
-Black-box CLI that measures what a caller actually hears on a call: how fast the agent goes quiet when interrupted, false interruptions, turn gaps, and concurrent load over LiveKit or local loopback. Exports JSON, Markdown, self-contained HTML traces, and OpenTelemetry spans (Langfuse / Phoenix).  
-[Repo](https://github.com/AQIB-NAWAB/voice-eval-toolkit) · [Landing page](https://voice-eval-toolkit.vercel.app) · [Explainer](https://www.aqibnawab.top/projects/voice-eval-toolkit)
+I also founded [Edorax](https://www.edorax.com/) and am open to **Voice AI & Software Engineering roles** (remote).
 
-<img src="./assets/bargein-timeline.png" alt="Loopback call timeline showing caller interruption and 200 ms agent stop latency from qsv bargein" width="100%" />
+[aqibnawab.top](https://www.aqibnawab.top) · [Resume](https://www.aqibnawab.top/resume) · [X](https://x.com/1Muhammad_AQIB) · [LinkedIn](https://www.linkedin.com/in/m-aqib-nawab/) · [Email](mailto:aqibnawab1100@gmail.com)
 
-### [telephony-wer-bench](https://github.com/AQIB-NAWAB/telephony-wer-bench) (`twb`)
-Streaming speech-to-text benchmark for real phone audio. Applies seeded telephony impairments (8 kHz G.711 mu-law/A-law, Opus, Gilbert-Elliott burst packet loss, acoustic echo, jitter, background noise), streams 20 ms frames in real time, and reports WER, latency, and partial transcript stability.  
-[Repo](https://github.com/AQIB-NAWAB/telephony-wer-bench) · [Landing page](https://telephony-wer-bench.vercel.app) · [Explainer](https://www.aqibnawab.top/projects/telephony-wer-bench)
+<br clear="right" />
 
-<img src="./assets/wer-by-condition.png" alt="Streaming WER by telephony condition for Vosk and faster-whisper over 40 LibriSpeech utterances" width="100%" />
+## Voice AI projects
 
-### [QuickStart AI](https://github.com/AQIB-NAWAB/Quickstart-AI)
-Open-source multi-tenant voice and chat agent platform (in development). Connects SIP and LiveKit calling, streaming STT/LLM/TTS, custom tools, staff inbox handoff, and outbound campaigns across 7 separate backend services.  
-[Repo](https://github.com/AQIB-NAWAB/Quickstart-AI) · [Live](https://quickstartai.site/) · [Explainer](https://www.aqibnawab.top/projects/quickstart-ai)
+- **[QuickStart AI](https://github.com/AQIB-NAWAB/Quickstart-AI)**: Open-source platform for building AI voice and chat agents with LiveKit calling, tool calling, knowledge retrieval, staff handoff, and outbound campaigns. ([Live](https://quickstartai.site/) · [Demo](https://youtu.be/MwNOuVCunjQ))
+- **[voice-eval-toolkit](https://github.com/AQIB-NAWAB/voice-eval-toolkit)** (`qsv`): Black-box evaluation CLI for Voice AI agents. Measures barge-in stop speed, false interruptions, turn-taking latency, and concurrent call load on LiveKit, with OpenTelemetry export to Langfuse and Phoenix. ([Site](https://voice-eval-toolkit.vercel.app))
+- **[telephony-wer-bench](https://github.com/AQIB-NAWAB/telephony-wer-bench)** (`twb`): Benchmarks streaming Speech-to-Text models (Whisper, Vosk, Deepgram, OpenAI, AssemblyAI) on realistic call audio for WER, time-to-first-partial, and transcript stability. ([Site](https://telephony-wer-bench.vercel.app))
 
-## Voice AI talk & notes
+## Writing & talks
 
-- [From Phone Call to AI Conversation (YouTube talk)](https://youtu.be/sviflxmcdhM?si=A1rstadfVIMFBgJG): WebRTC handshakes, jitter buffers, barge-in scoring, and phone-line STT benchmarks.
-- [How OpenAI Made Voice AI Feel Like a Real Conversation: 8 Engineering Changes](https://www.aqibnawab.top/blogs/openai-voice-ai-engineering)
-- [Voice Jitter Buffer: The Hardest Part of Building AI Voice Agents](https://www.aqibnawab.top/blogs/voice-jitter-buffer)
-- [WebRTC: Real-Time Communication on the Web](https://www.aqibnawab.top/blogs/webrtc)
-- [Two people saved the same agent. One change vanished.](https://www.aqibnawab.top/blogs/two-people-saved-the-same-agent)
-- [We Stopped Installing LLM SDKs in Every Microservice](https://www.aqibnawab.top/blogs/outbound-services-resilience)
+I write deep dives on Voice AI and production AI engineering at **[aqibnawab.top/blogs](https://www.aqibnawab.top/blogs)**.
 
-## Stack
+| Date | Post / Talk |
+| :--- | :--- |
+| Talk | [**From Phone Call to AI Conversation: How Voice AI Works Behind the Scenes (YouTube)**](https://youtu.be/sviflxmcdhM?si=A1rstadfVIMFBgJG) |
+| Nov 2026 | [**How OpenAI Made Voice AI Feel Like a Real Conversation: 8 Engineering Changes**](https://www.aqibnawab.top/blogs/openai-voice-ai-engineering) |
+| Oct 2026 | [**Voice Jitter Buffer: The Hardest Part of Building AI Voice Agents**](https://www.aqibnawab.top/blogs/voice-jitter-buffer) |
+| Oct 2026 | [**How I Use Cursor and AI Coding Agents to Ship Features That Actually Last**](https://www.aqibnawab.top/blogs/context-before-code) |
+| Sep 2026 | [**Two People Saved the Same Agent. One Change Vanished.**](https://www.aqibnawab.top/blogs/two-people-saved-the-same-agent) |
+| Sep 2026 | [**We Stopped Installing LLM SDKs in Every Microservice**](https://www.aqibnawab.top/blogs/outbound-services-resilience) |
+| Jul 2026 | [**From Prompt Engineering to Loop Engineering: How AI Agents Actually Get Work Done**](https://www.aqibnawab.top/blogs/prompt-to-loop-engineering) |
 
-- **Voice & real-time:** LiveKit (rooms, agents, SIP), WebRTC, RTP / jitter buffers, Twilio, Telnyx, OpenAI Realtime API, Deepgram, Whisper, Vosk, ElevenLabs, Cartesia, VAD, 8 kHz G.711 DSP.
-- **Backend & infra:** TypeScript, Node.js, NestJS, Python, FastAPI, PostgreSQL, pgvector, Redis, BullMQ, Kafka, Docker, Kubernetes, AWS, OpenTelemetry.
-- **Frontend & mobile:** React, Next.js, React Native, Kotlin (Android), Electron.
+## Voice AI stack
 
-## Other shipped work & open source
+- **Voice & speech:** LiveKit Agents, OpenAI Realtime API, Deepgram, Whisper, ElevenLabs, Cartesia, Silero & WebRTC VAD, turn detection & barge-in, Twilio / Telnyx.
+- **Agents & evals:** LangGraph, LangChain, MCP, RAG, pgvector, OpenTelemetry (Langfuse / Phoenix), voice eval harnesses.
+- **Engineering:** Python, TypeScript, Node.js, NestJS, FastAPI, React, Next.js, PostgreSQL, Redis, Docker, Kubernetes.
 
-- **[Edorax](https://www.edorax.com/)** (Founder, Aug 2026 to present): hands-on engineering learning platform across Next.js, Express/PostgreSQL, and Electron (30 published courses, 277 enrollments, 21 browser visual labs, 46 Docker/Linux shell labs).
-- **RideNear** (Software Engineer, Jul 2025 to Aug 2026): backend and full-stack work on a multi-tenant transport platform with 45-permission RBAC, feature flags, an MCP AI agent over Firebase and AWS RDS, and a localized CMS.
-- **[P&L App](https://pnlapp.co/)** (Lead Developer, Jan 2024 to Feb 2026): React Native trading journal with 50,000+ Google Play downloads, 20+ brokerages synced via SnapTrade, and a native Kotlin Discipline Mode using Android Accessibility APIs.
-- **[B0Bot](https://github.com/c2siorg/b0bot)** (GSoC 2026, C2SI): split a Flask monolith into API, ingestion, and notification services with PostgreSQL/pgvector, Redis, and BullMQ. [Final report](https://github.com/c2siorg/GSoC/blob/master/GSoC-2026/07-Muhammad-Aqib-B0Bot.md).
-- **[Expensify/App](https://github.com/Expensify/App/pull/65201)** ($500 bounty) · **[JSON Schema](https://github.com/search?q=author%3AAQIB-NAWAB+org%3Ajson-schema-org+is%3Apr+is%3Amerged&type=pullrequests)** (13+ merged PRs) · **Dental Strivers LMS** (220 lessons, HLS video, voice assistant) · **Dev Weekends** (mentor).
+## Previously & open source
+
+- **[Edorax](https://www.edorax.com/)** (Founder, Aug 2026 to present): live engineering learning platform with 30 courses, 277 enrollments, and 67 interactive labs across Next.js, PostgreSQL, and Electron.
+- **RideNear** (Software Engineer, Jul 2025 to Aug 2026): multi-tenant platforms, 45-permission RBAC, and an MCP AI agent over Firebase and AWS RDS.
+- **[P&L App](https://pnlapp.co/)** (Lead Developer, Jan 2024 to Feb 2026): cross-platform React Native + native Kotlin trading journal with 50,000+ Play Store downloads.
+- **Open source:** [GSoC '26 with C2SI (B0Bot)](https://github.com/c2siorg/b0bot) · [Expensify ($500 bounty)](https://github.com/Expensify/App/pull/65201) · [JSON Schema (13+ merged PRs)](https://github.com/search?q=author%3AAQIB-NAWAB+org%3Ajson-schema-org+is%3Apr+is%3Amerged&type=pullrequests).
