@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="316" viewBox="0 0 860 316" role="img" aria-labelledby="title desc">
+  <title id="title">Muhammad Aqib — Voice AI Systems Engineer</title>
+  <desc id="desc">Voice AI Systems Engineer building real-time WebRTC, LiveKit, SIP pipelines, barge-in evaluation harnesses, and telephony STT benchmarks.</desc>
+  <defs>
+    <style>
+      .f { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif; }
+      .m { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.7; }
+      }
+      @keyframes waveA {
+        0%, 100% { transform: scaleY(0.55); }
+        50% { transform: scaleY(1.0); }
+      }
+      @keyframes waveB {
+        0%, 100% { transform: scaleY(1.0); }
+        50% { transform: scaleY(0.45); }
+      }
+      @keyframes flow {
+        0% { stroke-dashoffset: 24; }
+        100% { stroke-dashoffset: 0; }
+      }
+      .ring { animation: pulse 2.2s ease-in-out infinite; }
+      .bar-a { transform-box: fill-box; transform-origin: center; animation: waveA 1.7s ease-in-out infinite; }
+      .bar-b { transform-box: fill-box; transform-origin: center; animation: waveB 1.9s ease-in-out infinite; }
+      .wire { stroke-dasharray: 4 4; animation: flow 1.2s linear infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .ring, .bar-a, .bar-b, .wire { animation: none; }
+      }
+    </style>
+    <linearGradient id="bgDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="65%" stop-color="#0d1017" />
+      <stop offset="100%" stop-color="#090b10" />
+    </linearGradient>
+    <linearGradient id="accentGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <pattern id="gridDark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Main Frame -->
+  <rect x="0.5" y="0.5" width="859" height="315" rx="16" fill="url(#bgDark)" stroke="#27272a" stroke-width="1" />
+  <rect x="1" y="1" width="858" height="314" rx="15" fill="url(#gridDark)" />
+  <rect x="28" y="1" width="160" height="2" rx="1" fill="url(#accentGlow)" />
+
+  <!-- Top Telemetry Row -->
+  <rect x="28" y="22" width="262" height="26" rx="13" fill="#18181b" stroke="#27272a" stroke-width="1" />
+  <circle cx="42" cy="35" r="7" fill="#10b981" class="ring" />
+  <circle cx="42" cy="35" r="3.8" fill="#10b981" />
+  <text x="55" y="39" class="f" font-size="11.2" font-weight="600" fill="#fafafa">Open to Voice AI &amp; Engineering roles</text>
+
+  <text x="832" y="39" text-anchor="end" class="m" font-size="10.5" font-weight="500" fill="#71717a">SIP · WEBRTC · LIVEKIT · 20ms RTP · AQIBNAWAB.TOP</text>
+
+  <!-- Left: Voice AI Identity -->
+  <text x="28" y="92" class="f" font-size="33" font-weight="700" letter-spacing="-0.9" fill="#fafafa">Muhammad Aqib</text>
+  <text x="28" y="118" class="f" font-size="15.5" font-weight="600" fill="#38bdf8">Voice AI &amp; Real-Time Systems Engineer</text>
+  <text x="28" y="143" class="f" font-size="13" fill="#a1a1aa">Building low-latency voice agents, barge-in evaluation harnesses, and</text>
+  <text x="28" y="162" class="f" font-size="13" fill="#a1a1aa">8 kHz telephony STT benchmarks. Founder of Edorax · GSoC '26 (C2SI).</text>
+
+  <!-- Mini Voice Focus Chips -->
+  <rect x="28" y="180" width="96" height="24" rx="6" fill="#14171f" stroke="#27272a" />
+  <text x="76" y="196" text-anchor="middle" class="m" font-size="10.2" fill="#e4e4e7">LiveKit / SIP</text>
+
+  <rect x="132" y="180" width="94" height="24" rx="6" fill="#14171f" stroke="#27272a" />
+  <text x="179" y="196" text-anchor="middle" class="m" font-size="10.2" fill="#e4e4e7">WebRTC / RTP</text>
+
+  <rect x="234" y="180" width="102" height="24" rx="6" fill="#14171f" stroke="#27272a" />
+  <text x="285" y="196" text-anchor="middle" class="m" font-size="10.2" fill="#e4e4e7">VAD &amp; Barge-In</text>
+
+  <rect x="344" y="180" width="112" height="24" rx="6" fill="#14171f" stroke="#27272a" />
+  <text x="400" y="196" text-anchor="middle" class="m" font-size="10.2" fill="#e4e4e7">STT / TTS Evals</text>
+
+  <!-- Right: Live Barge-In & Waveform Monitor -->
+  <rect x="518" y="64" width="314" height="140" rx="12" fill="#111218" stroke="#27272a" stroke-width="1" />
+  <text x="534" y="84" class="m" font-size="9.5" font-weight="600" fill="#71717a">DUPLEX CALL MONITOR · 8 kHz G.711</text>
+  <circle cx="816" cy="80" r="3.5" fill="#10b981" />
+
+  <!-- Center Zero Axis -->
+  <line x1="534" y1="138" x2="816" y2="138" stroke="#27272a" stroke-width="1" />
+
+  <!-- Agent Audio Bars (Indigo/Sky — left half before interrupt) -->
+  <g fill="#818cf8">
+    <rect x="538" y="128" width="4" height="20" rx="2" class="bar-a" />
+    <rect x="547" y="118" width="4" height="40" rx="2" class="bar-b" />
+    <rect x="556" y="124" width="4" height="28" rx="2" class="bar-a" />
+    <rect x="565" y="110" width="4" height="56" rx="2" class="bar-b" />
+    <rect x="574" y="116" width="4" height="44" rx="2" class="bar-a" />
+    <rect x="583" y="106" width="4" height="64" rx="2" class="bar-b" />
+    <rect x="592" y="115" width="4" height="46" rx="2" class="bar-a" />
+    <rect x="601" y="122" width="4" height="32" rx="2" class="bar-b" />
+    <rect x="610" y="112" width="4" height="52" rx="2" class="bar-a" />
+    <rect x="619" y="120" width="4" height="36" rx="2" class="bar-b" />
+    <rect x="628" y="126" width="4" height="24" rx="2" class="bar-a" />
+    <rect x="637" y="130" width="4" height="16" rx="2" class="bar-b" />
+    <rect x="646" y="133" width="4" height="10" rx="2" opacity="0.7" />
+    <rect x="655" y="135" width="4" height="6" rx="2" opacity="0.4" />
+  </g>
+
+  <!-- Barge-In Cutoff Marker -->
+  <line x1="668" y1="96" x2="668" y2="178" stroke="#f59e0b" stroke-width="1.2" stroke-dasharray="3 3" />
+  <rect x="674" y="96" width="136" height="18" rx="4" fill="#29200e" stroke="#f59e0b" stroke-opacity="0.45" />
+  <text x="681" y="108.5" class="m" font-size="9.2" font-weight="600" fill="#fbbf24">BARGE-IN STOP ~180ms</text>
+
+  <!-- Caller Audio Bars (Emerald/Cyan — interrupting cleanly) -->
+  <g fill="#10b981">
+    <rect x="676" y="130" width="4" height="16" rx="2" class="bar-b" />
+    <rect x="685" y="121" width="4" height="34" rx="2" class="bar-a" />
+    <rect x="694" y="114" width="4" height="48" rx="2" class="bar-b" />
+    <rect x="703" y="119" width="4" height="38" rx="2" class="bar-a" />
+    <rect x="712" y="124" width="4" height="28" rx="2" class="bar-b" />
+    <rect x="721" y="116" width="4" height="44" rx="2" class="bar-a" />
+    <rect x="730" y="122" width="4" height="32" rx="2" class="bar-b" />
+    <rect x="739" y="126" width="4" height="24" rx="2" class="bar-a" />
+    <rect x="748" y="118" width="4" height="40" rx="2" class="bar-b" />
+    <rect x="757" y="125" width="4" height="26" rx="2" class="bar-a" />
+    <rect x="766" y="129" width="4" height="18" rx="2" class="bar-b" />
+    <rect x="775" y="123" width="4" height="30" rx="2" class="bar-a" />
+    <rect x="784" y="128" width="4" height="20" rx="2" class="bar-b" />
+    <rect x="793" y="131" width="4" height="14" rx="2" class="bar-a" />
+    <rect x="802" y="133" width="4" height="10" rx="2" class="bar-b" />
+  </g>
+
+  <!-- Legend inside Monitor -->
+  <circle cx="538" cy="191" r="3" fill="#818cf8" />
+  <text x="546" y="194" class="m" font-size="9.2" fill="#a1a1aa">Agent TTS</text>
+  <circle cx="622" cy="191" r="3" fill="#10b981" />
+  <text x="630" y="194" class="m" font-size="9.2" fill="#a1a1aa">Caller VAD</text>
+  <text x="816" y="194" text-anchor="end" class="m" font-size="9.2" fill="#71717a">0 false cutoffs</text>
+
+  <!-- Bottom Strip: Full-Duplex Voice AI Pipeline -->
+  <rect x="28" y="224" width="804" height="68" rx="12" fill="#111218" stroke="#27272a" stroke-width="1" />
+  <text x="44" y="242" class="m" font-size="9.3" font-weight="600" fill="#71717a">REAL-TIME VOICE AI PIPELINE I BUILD &amp; MEASURE</text>
+
+  <!-- Pipeline Connectors -->
+  <line x1="146" y1="266" x2="178" y2="266" stroke="#38bdf8" stroke-width="1.5" class="wire" />
+  <line x1="278" y1="266" x2="310" y2="266" stroke="#38bdf8" stroke-width="1.5" class="wire" />
+  <line x1="410" y1="266" x2="442" y2="266" stroke="#38bdf8" stroke-width="1.5" class="wire" />
+  <line x1="542" y1="266" x2="574" y2="266" stroke="#38bdf8" stroke-width="1.5" class="wire" />
+  <line x1="674" y1="266" x2="706" y2="266" stroke="#38bdf8" stroke-width="1.5" class="wire" />
+
+  <!-- Stage 1 -->
+  <rect x="44" y="252" width="102" height="28" rx="7" fill="#18181b" stroke="#27272a" />
+  <text x="95" y="270" text-anchor="middle" class="m" font-size="10.2" font-weight="600" fill="#fafafa">SIP / WebRTC</text>
+
+  <!-- Stage 2 -->
+  <rect x="178" y="252" width="100" height="28" rx="7" fill="#18181b" stroke="#27272a" />
+  <text x="228" y="270" text-anchor="middle" class="m" font-size="10.2" font-weight="600" fill="#fafafa">Jitter Buffer</text>
+
+  <!-- Stage 3 -->
+  <rect x="310" y="252" width="100" height="28" rx="7" fill="#18181b" stroke="#10b981" stroke-opacity="0.5" />
+  <text x="360" y="270" text-anchor="middle" class="m" font-size="10.2" font-weight="600" fill="#34d399">VAD + Barge-In</text>
+
+  <!-- Stage 4 -->
+  <rect x="442" y="252" width="100" height="28" rx="7" fill="#18181b" stroke="#27272a" />
+  <text x="492" y="270" text-anchor="middle" class="m" font-size="10.2" font-weight="600" fill="#fafafa">Streaming STT</text>
+
+  <!-- Stage 5 -->
+  <rect x="574" y="252" width="100" height="28" rx="7" fill="#18181b" stroke="#27272a" />
+  <text x="624" y="270" text-anchor="middle" class="m" font-size="10.2" font-weight="600" fill="#fafafa">LLM + Tools</text>
+
+  <!-- Stage 6 -->
+  <rect x="706" y="252" width="108" height="28" rx="7" fill="#18181b" stroke="#818cf8" stroke-opacity="0.55" />
+  <text x="760" y="270" text-anchor="middle" class="m" font-size="10.2" font-weight="600" fill="#a5b4fc">Streaming TTS</text>
+</svg>
