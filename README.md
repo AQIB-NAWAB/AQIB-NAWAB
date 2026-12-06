@@ -10,7 +10,7 @@ Right now I'm building [QuickStart AI](https://github.com/AQIB-NAWAB/Quickstart-
 
 I also founded [Edorax](https://www.edorax.com/) and am open to **Voice AI & Software Engineering roles** (remote).
 
-[aqibnawab.top](https://www.aqibnawab.top) · [Resume](https://www.aqibnawab.top/resume) · [X](https://x.com/1Muhammad_AQIB) · [LinkedIn](https://www.linkedin.com/in/m-aqib-nawab/) · [Email](mailto:aqibnawab1100@gmail.com)
+[aqibnawab.com](https://www.aqibnawab.com) · [Resume](https://www.aqibnawab.com/resume) · [X](https://x.com/1Muhammad_AQIB) · [LinkedIn](https://www.linkedin.com/in/m-aqib-nawab/) · [Email](mailto:aqibnawab1100@gmail.com)
 
 <br clear="right" />
 
@@ -22,17 +22,17 @@ I also founded [Edorax](https://www.edorax.com/) and am open to **Voice AI & Sof
 
 ## Writing & talks
 
-I write deep dives on Voice AI and production AI engineering at **[aqibnawab.top/blogs](https://www.aqibnawab.top/blogs)**.
+I write deep dives on Voice AI and production AI engineering at **[aqibnawab.com/blogs](https://www.aqibnawab.com/blogs)**.
 
 | Date | Post / Talk |
 | :--- | :--- |
 | Talk | [**From Phone Call to AI Conversation: How Voice AI Works Behind the Scenes (YouTube)**](https://youtu.be/sviflxmcdhM?si=A1rstadfVIMFBgJG) |
-| Nov 2026 | [**How OpenAI Made Voice AI Feel Like a Real Conversation: 8 Engineering Changes**](https://www.aqibnawab.top/blogs/openai-voice-ai-engineering) |
-| Oct 2026 | [**Voice Jitter Buffer: The Hardest Part of Building AI Voice Agents**](https://www.aqibnawab.top/blogs/voice-jitter-buffer) |
-| Oct 2026 | [**How I Use Cursor and AI Coding Agents to Ship Features That Actually Last**](https://www.aqibnawab.top/blogs/context-before-code) |
-| Sep 2026 | [**Two People Saved the Same Agent. One Change Vanished.**](https://www.aqibnawab.top/blogs/two-people-saved-the-same-agent) |
-| Sep 2026 | [**We Stopped Installing LLM SDKs in Every Microservice**](https://www.aqibnawab.top/blogs/outbound-services-resilience) |
-| Jul 2026 | [**From Prompt Engineering to Loop Engineering: How AI Agents Actually Get Work Done**](https://www.aqibnawab.top/blogs/prompt-to-loop-engineering) |
+| Nov 2026 | [**How OpenAI Made Voice AI Feel Like a Real Conversation: 8 Engineering Changes**](https://www.aqibnawab.com/blogs/openai-voice-ai-engineering) |
+| Oct 2026 | [**Voice Jitter Buffer: The Hardest Part of Building AI Voice Agents**](https://www.aqibnawab.com/blogs/voice-jitter-buffer) |
+| Oct 2026 | [**How I Use Cursor and AI Coding Agents to Ship Features That Actually Last**](https://www.aqibnawab.com/blogs/context-before-code) |
+| Sep 2026 | [**Two People Saved the Same Agent. One Change Vanished.**](https://www.aqibnawab.com/blogs/two-people-saved-the-same-agent) |
+| Sep 2026 | [**We Stopped Installing LLM SDKs in Every Microservice**](https://www.aqibnawab.com/blogs/outbound-services-resilience) |
+| Jul 2026 | [**From Prompt Engineering to Loop Engineering: How AI Agents Actually Get Work Done**](https://www.aqibnawab.com/blogs/prompt-to-loop-engineering) |
 
 ## Voice AI stack
 
